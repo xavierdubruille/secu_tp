@@ -5,7 +5,7 @@ Vous auditez une instance locale d'OWASP Juice Shop, dans votre VM Kali. Au TP4,
 
 ## Ce que vous allez faire
 
-Vous êtes un client ordinaire de la boutique. Vous allez : **regarder le panier d'un autre client**, **vous connecter en administrateur** sans l'être, **vous forger votre propre compte admin**, puis **passer une commande qui vous enrichit**. En démonstration, je vous montre comment **réécrire votre identité** dans votre jeton de session.
+Vous êtes un client ordinaire de la boutique. Vous allez : **regarder le panier d'un autre client**, **vous connecter en administrateur** sans l'être, **vous forger votre propre compte admin**, puis **passer une commande qui vous enrichit**. En option, vous pourrez aussi **réécrire votre identité** dans votre jeton de session.
 
 Une question tout du long : *une fois connecté, qu'est-ce qui vous empêche de voir et de faire ce qui ne vous appartient pas ?*
 
@@ -134,11 +134,11 @@ Le serveur vérifie bien que le panier est le vôtre. Vous allez contourner cett
 
 **Défense.** Le vrai correctif est un **jeton anti-CSRF** imprévisible, lié à la session, exigé pour toute action sensible : le site attaquant ne peut pas le deviner. En appui : cookies `SameSite=Strict` et `Secure`, vérification de l'en-tête `Origin`/`Referer`. Ne jamais compter sur le seul cookie de session.
 
-## Waw (démonstration) · Forger votre identité dans le jeton
+## En option · Forger votre identité dans le jeton
 
 Quand vous vous connectez, l'application vous donne un **JWT** : un jeton qui dit qui vous êtes. Le navigateur le renvoie à chaque requête, et l'application le croit.
 
-Je le montre en direct : on ouvre le jeton (ce n'est que du base64, pas du chiffrement), on change l'e-mail, on neutralise la signature (`alg:none`), et l'application accepte un jeton que personne n'a signé. Ceux qui veulent peuvent **décoder leur jeton sur [jwt.io](https://jwt.io)** et le **forger avec l'extension JWT Editor de Burp**.
+Ce jeton n'est que du **base64**, pas du chiffrement : on peut l'ouvrir, changer l'e-mail, neutraliser la signature (`alg:none`). Une application qui ne vérifie pas la signature accepte alors un jeton que personne n'a signé. Pour essayer : **décodez votre jeton sur [jwt.io](https://jwt.io)** et **forgez-le avec l'extension JWT Editor de Burp**.
 
 > À retenir pour l'examen : un jeton de session doit être **signé** et sa signature **vérifiée** côté serveur ; un jeton `alg:none` (sans signature) doit être rejeté ; on ne met jamais de secret dans un jeton, il est lisible par tous.
 
