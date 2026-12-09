@@ -105,7 +105,7 @@ par le ransomware DarkSide. Les attaquants entrent par un compte VPN qui ne serv
 mot de passe compromis, sans MFA. Ils chiffrent l'informatique de gestion. Par précaution,
 l'entreprise arrête l'oléoduc cinq jours et paie une rançon d'environ 4,4 millions de dollars.
 
-**Étape 1, sans regarder la réponse (15 min).** Avec la matrice D3FEND, proposez 4 parades qui
+**Étape 1, avant d'ouvrir l'analyse de MITRE (15 min).** Avec la matrice D3FEND, proposez 4 parades qui
 auraient arrêté ou ralenti l'attaque, dans au moins 3 tactiques différentes. Pour chacune : son nom,
 sa tactique, et l'étape de l'attaque qu'elle casse.
 
