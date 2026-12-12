@@ -17,6 +17,11 @@ cd secu_tp
 
 Pour mettre à jour plus tard : `git pull`.
 
+## La théorie
+
+Les slides de théorie de chaque séance (PDF) et une fiche récapitulative : [`theorie/`](theorie/).
+Quasi la version finale ; celle qui fait foi est sur Moodle.
+
 ## Les TP
 
 | Dossier | TP |
