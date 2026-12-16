@@ -22,6 +22,10 @@ Pour mettre à jour plus tard : `git pull`.
 Les slides de théorie de chaque séance (PDF) et une fiche récapitulative : [`theorie/`](theorie/).
 Quasi la version finale ; celle qui fait foi est sur Moodle.
 
+## Les projets d'examen
+
+Sept examens conçus par la classe pour le projet, avec leur environnement et leur corrigé, à jouer pour réviser : [`projets-examen/`](projets-examen/).
+
 ## Les TP
 
 | Dossier | TP |
