@@ -35,4 +35,18 @@ Deux remarques pratiques :
 
 Merci à eux.
 
+## Les autres projets
+
+Les autres groupes ont aussi conçu un examen. Voici leurs remises, telles que déposées sur Moodle (zip original, non relu ni corrigé par moi).
+
+| Dossier | Auteurs |
+|---|---|
+| [`Charlier-Schweicher/`](Charlier-Schweicher/) | Thomas Charlier, Cyril Schweicher |
+| [`Gokalp/`](Gokalp/) | Daniel Gokalp |
+| [`Hasanov-Peeters/`](Hasanov-Peeters/) | Mustafa Hasanov, Arnaud Peeters |
+| [`MunguiaCoca/`](MunguiaCoca/) | Gaspard Munguia Coca |
+| [`Scherlippens-Lelievre/`](Scherlippens-Lelievre/) | Ethan Scherlippens, Léo Lelievre |
+| [`Stevant-Ketels/`](Stevant-Ketels/) | William Stevant, Noah Ketels |
+| [`Valcke/`](Valcke/) | Tristan Valcke |
+
 Une erreur, un fichier qui ne démarre pas ? Dites-le dans [`retours/`](../retours/).
