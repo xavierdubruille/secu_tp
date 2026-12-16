@@ -1,0 +1,21 @@
+NOVA - incident simulé, traces de diagnostic (pas une capture réelle).
+
+Le poste utilisateur 10.9.0.10 communique avec sa passerelle 10.9.0.1.
+MAC légitime de la passerelle : 02:00:00:00:09:01.
+Le poste 10.9.0.99 possède la MAC 02:00:00:00:09:99.
+
+Cache ARP sur le poste 10.9.0.10 avant l'incident :
+10.9.0.1   02:00:00:00:09:01
+
+Cache ARP sur le même poste après l'incident :
+10.9.0.1   02:00:00:00:09:99
+
+Le journal du labo indique que le poste 10.9.0.99 a relayé les paquets
+entre le poste utilisateur et la passerelle. Une session HTTP non
+chiffrée a transité pendant cette période. Rien ne prouve que le contenu
+a été modifié.
+
+Autre événement (indépendant) : un compte VPN inutilisé mais encore actif
+est utilisé avec un mot de passe compromis. Aucune MFA n'est activée.
+Le compte accède ensuite à un serveur de fichiers. Des fichiers sont
+chiffrés et deviennent inutilisables.

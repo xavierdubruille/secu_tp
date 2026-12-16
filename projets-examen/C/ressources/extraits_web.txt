@@ -1,0 +1,16 @@
+NOVA - extraits de code fictifs, à analyser seulement.
+Ces extraits ne sont PAS exécutés par application.py.
+
+A. Recherche de produits (pseudo-code côté serveur)
+    terme = requete.parametre("q")
+    sql = "SELECT nom, prix FROM produits WHERE nom = '" + terme + "'"
+    resultats = base.executer(sql)
+
+B. Affichage d'un avis (JavaScript côté navigateur)
+    // avis.texte vient d'un autre client et a été stocké par le serveur.
+    document.querySelector("#avis").innerHTML = avis.texte;
+
+C. Inscription (pseudo-code côté serveur)
+    compte = {"email": corps.email, "role": "client"}
+    compte.role = corps.role si ce champ existe, sinon "client"
+    base.enregistrer(compte)
