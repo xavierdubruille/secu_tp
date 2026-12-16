@@ -37,7 +37,7 @@ Merci à eux.
 
 ## Les autres projets
 
-Les autres groupes ont aussi conçu un examen. Voici leurs remises, telles que déposées sur Moodle (zip original, non relu ni corrigé par moi).
+Les autres groupes ont aussi conçu un examen. Voici leurs remises, telles que déposées sur Moodle (zip original).
 
 | Dossier | Auteurs |
 |---|---|
