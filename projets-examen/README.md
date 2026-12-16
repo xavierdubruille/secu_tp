@@ -2,7 +2,7 @@
 
 Pour le projet, chaque groupe a conçu un examen de 2 h sans Internet, avec son environnement et son corrigé. Voici sept des meilleurs, à jouer pour réviser.
 
-Les dossiers sont anonymes et les lettres sont tirées au hasard : A ne veut pas dire « le meilleur ». Chaque dossier est publié tel qu'il a été remis sur Moodle. J'ai seulement retiré les noms et les matricules.
+Chaque projet existe en deux versions : un dossier A à G, anonyme (lettres tirées au hasard, A ne veut pas dire « le meilleur »), et un dossier au nom de ses auteurs, tel qu'il a été remis sur Moodle. Le tableau en bas de page fait le lien.
 
 Mon conseil : lisez l'énoncé, jouez l'examen en 2 h chrono, puis comparez avec le corrigé. Plusieurs examens réutilisent les cibles des TP. Lancez-les depuis les dossiers des TP de ce dépôt.
 
@@ -20,5 +20,19 @@ Deux remarques pratiques :
 
 - **D** : lancez `make_session.sh` avec `--sans-clean`. Sans cette option, le script nettoie le dossier pour les candidats et efface le corrigé. Un `git restore .` le remet en place.
 - Deux labos ne tournent pas en même temps s'ils prennent le même réseau ou le même port. Avant d'en lancer un autre, arrêtez le précédent avec `docker compose down`.
+
+## Les auteurs
+
+| Dossier original | Auteurs | Version anonyme |
+|---|---|---|
+| [`Gay-Vergauwen/`](Gay-Vergauwen/) | Edward Gay, Sean Vergauwen | [`B/`](B/) |
+| [`Grolaux/`](Grolaux/) | Baptiste Grolaux | [`D/`](D/) |
+| [`Kockerols/`](Kockerols/) | Gildas Kockerols | [`C/`](C/) |
+| [`NgassamTchoupo-Somers/`](NgassamTchoupo-Somers/) | Paule Ngassam Tchoupo, Victor Somers | [`A/`](A/) |
+| [`Roger-Carlier/`](Roger-Carlier/) | Louis Roger, Sébastien Carlier | [`G/`](G/) |
+| [`Schraepen/`](Schraepen/) | Baptiste Schraepen | [`E/`](E/) |
+| [`Vanroy-Ducamp/`](Vanroy-Ducamp/) | Théo Vanroy, Diego Ducamp | [`F/`](F/) |
+
+Merci à eux.
 
 Une erreur, un fichier qui ne démarre pas ? Dites-le dans [`retours/`](../retours/).
