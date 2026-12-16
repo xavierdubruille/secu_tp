@@ -1,0 +1,3 @@
+# memo (brouillon) - a nettoyer avant mise en prod
+# note laissee par un dev, encodee 'au cas ou' :
+UmFwcGVsIGludGVybmUgVmVsb0NvbGlzIDogbGUgcG9ydGFpbCBkdSBwZXJzb25uZWwgZXN0IGh0dHBzOi8vd2VibWFpbC52ZWxvY29saXMuYmUgKGxvZ2luID0gcHJlbm9tLm5vbSkuIFZMQ3tsZV9iYXNlNjRfbmVzdF9wYXNfZHVfY2hpZmZyZW1lbnR9

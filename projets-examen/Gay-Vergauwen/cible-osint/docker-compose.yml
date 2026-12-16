@@ -1,0 +1,9 @@
+services:
+  velocolis:
+    image: nginx:alpine
+    container_name: velocolis-osint
+    ports:
+      - "8080:80"
+    volumes:
+      - ./site:/usr/share/nginx/html:ro
+    restart: unless-stopped
