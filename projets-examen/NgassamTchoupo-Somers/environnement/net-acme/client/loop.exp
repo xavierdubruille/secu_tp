@@ -1,0 +1,16 @@
+#!/usr/bin/expect -f
+# Boucle : l'utilisateur de A se connecte en Telnet sur B (10.9.0.6) et lit son flag.
+# Tout circule EN CLAIR -> capturable par un MITM.
+set timeout 30
+after 8000   ;# laisse le temps au serveur telnet de démarrer
+while 1 {
+    catch {
+        spawn telnet 10.9.0.6
+        expect "login:"   { send "seed\r" }
+        expect "Password:" { send "dees\r" }
+        expect "$ "        { send "cat /home/seed/flag.txt\r" }
+        expect "$ "        { send "exit\r" }
+        expect eof
+    }
+    sleep 20
+}
