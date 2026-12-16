@@ -1,0 +1,51 @@
+# Environnement d'examen « ACME » — 100 % maison (ne dépend ni de Juice Shop ni de SEED).
+# Lancement :  docker compose up -d --build
+# Arrêt     :  docker compose down
+services:
+
+  # ---- Portail web vulnérable (SQLi login, UNION, XSS stockée) ----
+  web-acme:
+    build: ./web-acme
+    container_name: acme-web
+    ports:
+      - "127.0.0.1:3001:5000"      # accessible sur http://127.0.0.1:3001
+    networks:
+      acme-net:
+        ipv4_address: 10.9.0.10
+
+  # ---- Client (hôte A) : se connecte en boucle à la victime en Telnet ----
+  client:
+    build: ./net-acme/client
+    container_name: acme-client
+    depends_on: [victim]
+    networks:
+      acme-net:
+        ipv4_address: 10.9.0.5
+    cap_add: ["NET_ADMIN"]
+
+  # ---- Victime réseau : Telnet en clair (cible du MITM) ----
+  victim:
+    build: ./net-acme/victim
+    container_name: acme-victim
+    networks:
+      acme-net:
+        ipv4_address: 10.9.0.6
+    cap_add: ["NET_ADMIN"]
+
+  # ---- Attaquant : Scapy pour l'ARP poisoning + capture ----
+  attacker:
+    build: ./net-acme/attacker
+    container_name: acme-attacker
+    networks:
+      acme-net:
+        ipv4_address: 10.9.0.105
+    cap_add: ["NET_ADMIN", "NET_RAW"]   # requis pour forger l'ARP et capturer
+    sysctls:
+      - net.ipv4.ip_forward=1            # relais activé : la communication n'est pas coupée
+
+networks:
+  acme-net:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 10.9.0.0/24
