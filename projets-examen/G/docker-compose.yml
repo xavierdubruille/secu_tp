@@ -1,0 +1,22 @@
+# Cible d'examen — Sécurité Réseau. Labo local et isolé.
+# Le service web écoute sur un port INHABITUEL (< 1000) : le scan doit le trouver.
+services:
+  houblon-portal:
+    build: ./web
+    container_name: houblon-portal
+    # Service sur un port atypique (850). Un scan par défaut (top-1000) le
+    # rate ; il faut élargir (-p1-1000 ou -p-). Hôte 985 -> conteneur 850
+    # (985 juste pour l'accès navigateur depuis l'hôte).
+    ports:
+      - "985:850"
+    networks:
+      acme_net:
+        ipv4_address: 172.30.0.10
+    restart: unless-stopped
+
+networks:
+  acme_net:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.30.0.0/24
